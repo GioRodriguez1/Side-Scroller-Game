@@ -1,3 +1,11 @@
+## Your Team
+
+- Giovanny Rodriguez (grodriguez34@wisc.edu)
+- Saeed Almheiri (smalmheiri@wisc.edu)
+
+Reach your partner directly by emailing the address above — it's their @wisc.edu NetID email.
+---
+
 # Typescript Game
 
 ## Setup
