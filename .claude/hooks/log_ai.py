@@ -226,6 +226,13 @@ def git_commit(repo_root: Path, log_file: Path):
 
     print(f"✅ ai_log committed: {rel}", file=sys.stderr)
 
+    result = run(["git", "push"])
+    if result.returncode != 0:
+        print(result.stderr.strip() or "Push failed.", file=sys.stderr)
+        return
+
+    print(f"✅ ai_log pushed: {rel}", file=sys.stderr)
+
 
 # ──────────────────────────────────────────────
 # Entry points
