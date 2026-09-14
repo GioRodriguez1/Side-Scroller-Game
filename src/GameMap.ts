@@ -16,6 +16,9 @@ export function computeParallaxX(
 }
 
 export class GameMap {
+    STARTING_LIVES = 3;
+    KNOCKBACK_DISTANCE = 50;
+
     tiles: p5.Image[][];
     tile_size: number;
     sprites: Sprite[];
@@ -24,6 +27,7 @@ export class GameMap {
     width: number; //height and width in tiles
     height: number;
     level: number;
+    lives: number;
     resources: ResourceManager;
     settings: Settings;
     prize: p5.SoundFile;
@@ -41,6 +45,7 @@ export class GameMap {
         this.prize = this.resources.getLoad("prize");
         this.music = this.resources.getLoad("music");
         this.boop = this.resources.getLoad("boop2");
+        this.lives = this.STARTING_LIVES;
         this.sprites = [];
         this.background = []; //this.resources.get("background");
         this.tile_size = this.resources.get("TILE_SIZE");
@@ -163,6 +168,11 @@ export class GameMap {
                 sprite.wakeUp();
             }
         });
+
+        fill(0);
+        noStroke();
+        textSize(24);
+        text("Lives: " + this.lives, 10, 30);
     }
 
     isCollision(s1: Sprite, s2: Sprite): boolean {
@@ -209,6 +219,17 @@ export class GameMap {
                     const pos = s.getPosition();
                     p.setPosition(p.getPosition().x, pos.y - p.getImage().height);
                     p.jump(true);
+                } else if (this.lives > 0) {
+                    this.lives -= 1;
+                    s.setState(CreatureState.DYING);
+                    if (this.settings.playEvents) {
+                        this.boop.play();
+                    }
+                    const knockbackDir = p.getPosition().x < s.getPosition().x ? -1 : 1;
+                    p.setPosition(
+                        p.getPosition().x + knockbackDir * this.KNOCKBACK_DISTANCE,
+                        p.getPosition().y
+                    );
                 } else {
                     p.setState(CreatureState.DYING);
                 }
@@ -284,6 +305,7 @@ export class GameMap {
         s.setPosition(newPos.x, newPos.y);
         if (s instanceof Player) {
             this.checkPlayerCollision(s as Player, false);
+            newPos.x = s.getPosition().x; //pick up any knockback applied above
         }
 
         //now update the y part of the position
