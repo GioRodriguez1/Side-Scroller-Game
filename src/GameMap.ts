@@ -178,7 +178,10 @@ export class GameMap {
         text(label, 10, 30);
         const iconStartX = 10 + textWidth(label);
         for (let i = 0; i < this.lives; i++) {
-            this.drawShieldIcon(iconStartX + i * (this.SHIELD_ICON_SIZE + this.SHIELD_ICON_GAP), 10);
+            this.drawShieldIcon(
+                iconStartX + i * (this.SHIELD_ICON_SIZE + this.SHIELD_ICON_GAP),
+                10
+            );
         }
     }
 
