@@ -116,7 +116,7 @@ export class GameManager {
             vel.x = -this.map.player.getMaxSpeed();
         }
         this.map.player.setVelocity(vel.x, vel.y);
-        if (this.jump.isPressed() && this.map.player.getState() == CreatureState.NORMAL) {
+        if (this.jump.isBeginPress() && this.map.player.getState() == CreatureState.NORMAL) {
             this.map.player.jump(false);
         }
         if (this.stop.isBeginPress()) {
