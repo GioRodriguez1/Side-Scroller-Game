@@ -5,8 +5,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 .claude/hooks/log_ai.py prompt",
-            "async": true
+            "command": "python3 .claude/hooks/log_ai.py prompt"
           }
         ]
       }
@@ -16,8 +15,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "python3 .claude/hooks/log_ai.py stop",
-            "async": true
+            "command": "python3 .claude/hooks/log_ai.py stop"
           }
         ]
       }
