@@ -18,6 +18,8 @@ export function computeParallaxX(
 export class GameMap {
     STARTING_LIVES = 3;
     KNOCKBACK_DISTANCE = 50;
+    SHIELD_ICON_SIZE = 18;
+    SHIELD_ICON_GAP = 6;
 
     tiles: p5.Image[][];
     tile_size: number;
@@ -172,7 +174,28 @@ export class GameMap {
         fill(0);
         noStroke();
         textSize(24);
-        text("Lives: " + this.lives, 10, 30);
+        const label = "Shields: ";
+        text(label, 10, 30);
+        const iconStartX = 10 + textWidth(label);
+        for (let i = 0; i < this.lives; i++) {
+            this.drawShieldIcon(iconStartX + i * (this.SHIELD_ICON_SIZE + this.SHIELD_ICON_GAP), 10);
+        }
+    }
+
+    drawShieldIcon(x: number, y: number) {
+        const w = this.SHIELD_ICON_SIZE;
+        const h = this.SHIELD_ICON_SIZE * 1.2;
+        fill(30, 144, 255);
+        stroke(0);
+        strokeWeight(1);
+        beginShape();
+        vertex(x, y);
+        vertex(x + w, y);
+        vertex(x + w, y + h * 0.6);
+        vertex(x + w / 2, y + h);
+        vertex(x, y + h * 0.6);
+        endShape(CLOSE);
+        noStroke();
     }
 
     isCollision(s1: Sprite, s2: Sprite): boolean {
