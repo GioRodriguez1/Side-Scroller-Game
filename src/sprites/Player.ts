@@ -4,12 +4,14 @@ export class Player extends Creature {
     MAX_SPEED: number;
     JUMP_SPEED: number;
     onGround: boolean;
+    canDoubleJump: boolean;
 
     constructor() {
         super();
         this.MAX_SPEED = 0.5;
         this.JUMP_SPEED = 0.95;
         this.onGround = false;
+        this.canDoubleJump = false;
     }
 
     getMaxSpeed() {
@@ -19,6 +21,7 @@ export class Player extends Creature {
     collideVertical() {
         if (this.velocity.y > 0) {
             this.onGround = true;
+            this.canDoubleJump = true;
         }
         this.velocity.y = 0;
     }
@@ -30,6 +33,10 @@ export class Player extends Creature {
     jump(forceJump: boolean) {
         if (this.onGround || forceJump) {
             this.onGround = false;
+            this.canDoubleJump = true;
+            this.setVelocity(0, -this.JUMP_SPEED);
+        } else if (this.canDoubleJump) {
+            this.canDoubleJump = false;
             this.setVelocity(0, -this.JUMP_SPEED);
         }
     }
@@ -77,6 +84,7 @@ export class Player extends Creature {
         p.currAnimName = this.currAnimName;
         p.currAnimation = p.animations[p.currAnimName];
         p.MAX_SPEED = this.MAX_SPEED;
+        p.canDoubleJump = this.canDoubleJump;
         return p;
     }
 }
