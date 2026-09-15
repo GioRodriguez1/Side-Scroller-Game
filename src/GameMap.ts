@@ -17,6 +17,7 @@ export function computeParallaxX(
 
 export class GameMap {
     STARTING_LIVES = 3;
+    MAX_LIVES = 3;
     KNOCKBACK_DISTANCE = 50;
     SHIELD_ICON_SIZE = 28;
     SHIELD_ICON_GAP = 8;
@@ -267,7 +268,7 @@ export class GameMap {
                 this.prize.play();
             }
         } else if (p instanceof Music) {
-            // no-op: music notes collected but have no effect yet
+            this.lives = Math.min(this.lives + 1, this.MAX_LIVES);
         } else if (p instanceof Heart) {
             this.level += 1;
             this.initialize();

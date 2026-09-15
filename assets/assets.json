@@ -1,11 +1,8 @@
 {
         "image": {
             "tile_A": "assets/images/tile_A.png",
-            "music1": "assets/images/music1.png",
-            "music3": "assets/images/music3.png",
             "tile_B": "assets/images/tile_B.png",
             "tile_C": "assets/images/tile_C.png",
-            "music2": "assets/images/music2.png",
             "tile_G": "assets/images/tile_G.png",
             "tile_F": "assets/images/tile_F.png",
             "tile_D": "assets/images/tile_D.png",
@@ -36,7 +33,9 @@
             "fuelcell2": "assets/images/fuelcell2.png",
             "fuelcell3": "assets/images/fuelcell3.png",
             "fuelcell4": "assets/images/fuelcell4.png",
-            "shield1": "assets/images/shield1.png"
+            "shield1": "assets/images/shield1.png",
+            "shield2": "assets/images/shield2.png",
+            "shield3": "assets/images/shield3.png"
         },
         "spritesheet": {
             "aliens": "assets/images/spritesheet_aliens.png"
