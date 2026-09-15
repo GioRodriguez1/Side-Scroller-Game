@@ -12,11 +12,11 @@
 AD                                                                                            CA
 AD                                                                                            CA
 AD                                                                                            CA
-AD                                         o         o                                        CA
-AD                                  oooooo         oo2ooooo                                   CA
-AD                           ooo   IIIIIII  oo1oo IIIIIIIII oooo o o                          CA
-AD       o               oo   2!       oooo EBBBF        o  EBBBF o1oo  o           oo        CA
-AD    oo    o   o    o   1   EBBF     IIIIIICAAAD           CAAAD BBBB o2ooo    ooooo   o     CA
-AD   o  o  o1o o o  o   BBBB CAAD                                 AAAA IIIII o o BBBB  o1*oo  CA
-AD 0      BBBB     BBBB AAAA                                                 BB  AAAA  EBBBF  CA
+AD                                         o          o                                       CA
+AD                                  oooooo          oo2ooooo                                  CA
+AD                           ooo   IIIIIII  oo1oo   IIIIIIIII oooo o o                        CA
+AD       o               oo   2!       oooo  EBBBF        o    EBBBF o1oo  o           oo     CA
+AD    oo    o   o    o   1     EBBF     IIIIIICAAD           CAAAD  BBBB  o2ooo    ooooo   o  CA
+AD   o  o  o1o o o  o    BBBB  CAAD                                  AAAA  IIIII o o BBBB  o1*CA
+AD 0      BBBB     BBBB  AAAA                                                 BB  AAAA  EBBBF CA
 ABBBBBBBBBAAAABBGHBAAAABBBBBBBBBBBBBBBBBBBBBGHBBBBBBBBBBBBBBBBBBBBBBBBBBGHBBBAABBBBBBBBCAAADBBBA
