@@ -1,0 +1,26 @@
+# Map file for tile-based game
+# (Lines that start with '#' are comments)
+# (Lines that start with '@' describe map-level information)
+#
+# The symbols are:
+#   (Space) Empty tile
+#   A..Z    Tiles A through Z
+#   o       Star
+#   !       Music Note
+#   *       Goal
+#   1       Bad Guy 1 (grub)
+#   2       Bad Guy 2 (fly)
+#   ^       PowerUp
+@parallax-layer bg3
+@music music
+AD                                                                                CA
+AD                                                                                CA
+AD                                                                                CA
+AD                                                            oo                  CA
+AD                    oo                                     o2 o                 CA
+AD                   o  o                                   IIIIII        oo      CA
+AD        oo        IIIII                    ! 2     *                   o  o     CA
+AD       o  o                  ^        EBBBBBBBBBBBBBBF                IIIIII    CA
+AD      IIIIII                IIII      CAAAAAAAAAAAAAAD                          CA
+AD 0              1                 1   CAAAAAAAAAAAAAAD                          CA
+ABBBBBBBBBBBBBGHBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBGHBBBBBBBBBBBBBBBBGHBBBBBBBBBBBBBA
