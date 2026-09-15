@@ -178,6 +178,13 @@ export class ResourceManager {
                         images = [this.loads[frame.img]]; //just a single image but keep as a list
                     }
                     images.forEach((img) => {
+                        if (
+                            Object.prototype.hasOwnProperty.call(frame, "width") ||
+                            Object.prototype.hasOwnProperty.call(frame, "height")
+                        ) {
+                            img = img.get(); //copy so we don't resize the shared loaded/sliced image
+                            img.resize(frame.width || 0, frame.height || 0);
+                        }
                         if (Object.prototype.hasOwnProperty.call(frame, "operators")) {
                             frame["operators"].forEach((operator) => {
                                 switch (operator) {
