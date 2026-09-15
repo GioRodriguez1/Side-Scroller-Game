@@ -277,6 +277,8 @@ export class GameMap {
         } else if (p instanceof Heart) {
             this.level += 1;
             this.initialize();
+        } else if (p instanceof PowerUp) {
+            this.lives = Math.min(this.lives + 1, this.MAX_LIVES);
         }
     }
 
