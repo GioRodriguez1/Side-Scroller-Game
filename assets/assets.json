@@ -35,7 +35,8 @@
             "fuelcell1": "assets/images/fuelcell1.png",
             "fuelcell2": "assets/images/fuelcell2.png",
             "fuelcell3": "assets/images/fuelcell3.png",
-            "fuelcell4": "assets/images/fuelcell4.png"
+            "fuelcell4": "assets/images/fuelcell4.png",
+            "shield1": "assets/images/shield1.png"
         },
         "spritesheet": {
             "aliens": "assets/images/spritesheet_aliens.png"

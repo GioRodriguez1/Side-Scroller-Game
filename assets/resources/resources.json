@@ -147,7 +147,8 @@
         "F": "tile_F",
         "G": "tile_G",
         "H": "tile_H",
-        "I": "tile_I"
+        "I": "tile_I",
+        "shield": "shield1"
     },
     "sounds": {
     },
