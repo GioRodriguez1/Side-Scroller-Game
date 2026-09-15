@@ -53,9 +53,9 @@
         "music": {
             "type": "Music",
             "default": [
-                {"img":"music1", "duration":150},
-                {"img":"music2", "duration":150},
-                {"img":"music3", "duration":150}
+                {"img":"shield1", "width":64, "height":64, "duration":150},
+                {"img":"shield2", "width":64, "height":64, "duration":150},
+                {"img":"shield3", "width":64, "height":64, "duration":150}
             ]
         },
         "fly": {
