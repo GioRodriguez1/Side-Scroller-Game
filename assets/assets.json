@@ -46,8 +46,8 @@
         },
         "sound": {
             "music": "assets/sounds/music.mp3",
-            "prize": "assets/sounds/prize.wav",
-            "boop2": "assets/sounds/boop2.wav"
+            "prize": "assets/sounds/forceField_000.mp3",
+            "boop2": "assets/sounds/impactMetal_004.mp3"
         },
         "json": {
             "resources": "assets/resources/resources.json"
