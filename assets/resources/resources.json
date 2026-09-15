@@ -128,10 +128,10 @@
         "star": {
             "type": "Star",
             "default": [
-                {"img":"star1", "duration":150},
-                {"img":"star2", "duration":150},
-                {"img":"star3", "duration":150},
-                {"img":"star4", "duration":150}
+                {"img":"fuelcell1", "width":64, "height":64, "duration":150},
+                {"img":"fuelcell2", "width":64, "height":64, "duration":150},
+                {"img":"fuelcell3", "width":64, "height":64, "duration":150},
+                {"img":"fuelcell4", "width":64, "height":64, "duration":150}
             ]
         }
     },

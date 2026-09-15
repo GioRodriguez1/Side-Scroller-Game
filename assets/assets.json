@@ -22,10 +22,6 @@
             "powerup1": "assets/images/powerup1.png",
             "tile_H": "assets/images/tile_H.png",
             "tile_I": "assets/images/tile_I.png",
-            "star1": "assets/images/star1.png",
-            "star3": "assets/images/star3.png",
-            "star2": "assets/images/star2.png",
-            "star4": "assets/images/star4.png",
             "ufo1": "assets/images/UFO1.png",
             "ufo2": "assets/images/UFO2.png",
             "ufo3": "assets/images/UFO3.png",
@@ -35,7 +31,11 @@
             "creature2": "assets/images/creature2.png",
             "portal1": "assets/images/portal1.png",
             "portal2": "assets/images/portal2.png",
-            "portal3": "assets/images/portal3.png"
+            "portal3": "assets/images/portal3.png",
+            "fuelcell1": "assets/images/fuelcell1.png",
+            "fuelcell2": "assets/images/fuelcell2.png",
+            "fuelcell3": "assets/images/fuelcell3.png",
+            "fuelcell4": "assets/images/fuelcell4.png"
         },
         "spritesheet": {
             "caveman": "assets/images/spritesheet_caveman.png"
