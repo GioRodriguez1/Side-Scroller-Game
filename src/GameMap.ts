@@ -36,6 +36,7 @@ export class GameMap {
     prize: p5.SoundFile;
     music: p5.SoundFile;
     boop: p5.SoundFile;
+    shieldPickup: p5.SoundFile;
     shieldImage: p5.Image;
 
     constructor(level: number, resources: ResourceManager, settings: Settings) {
@@ -49,6 +50,7 @@ export class GameMap {
         this.prize = this.resources.getLoad("prize");
         this.music = this.resources.getLoad("music");
         this.boop = this.resources.getLoad("boop2");
+        this.shieldPickup = this.resources.getLoad("shieldPickup");
         this.shieldImage = this.resources.get("shield");
         this.lives = this.STARTING_LIVES;
         this.sprites = [];
@@ -268,6 +270,9 @@ export class GameMap {
                 this.prize.play();
             }
         } else if (p instanceof Music) {
+            if (this.lives < this.MAX_LIVES && this.settings.playEvents) {
+                this.shieldPickup.play();
+            }
             this.lives = Math.min(this.lives + 1, this.MAX_LIVES);
         } else if (p instanceof Heart) {
             this.level += 1;
