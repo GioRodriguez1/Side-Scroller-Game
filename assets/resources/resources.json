@@ -3,16 +3,16 @@
         "caveman": {
             "type": "Grub",
             "left": [
-                {"sheet":"caveman", "rows":4, "cols":4, "duration":150}
+                {"sheet":"aliens", "rows":4, "cols":4, "width":64, "height":64, "duration":150}
             ],
             "right": [
-                {"sheet":"caveman", "operators":["mirror"], "rows":4, "cols":4, "duration":150}
+                {"sheet":"aliens", "operators":["mirror"], "rows":4, "cols":4, "width":64, "height":64, "duration":150}
             ],
             "deadRight": [
-                {"sheet":"caveman", "operators":["flip"], "rows":4, "cols":4, "duration":150}
+                {"sheet":"aliens", "operators":["flip"], "rows":4, "cols":4, "width":64, "height":64, "duration":150}
             ],
             "deadLeft": [
-                {"sheet":"caveman", "operators":["flip","mirror"], "rows":4, "cols":4, "duration":150}
+                {"sheet":"aliens", "operators":["flip","mirror"], "rows":4, "cols":4, "width":64, "height":64, "duration":150}
             ]
         },
         "player": {
@@ -61,24 +61,32 @@
         "fly": {
             "type": "Fly",
             "left": [
-                {"img":"fly1", "duration":150},
-                {"img":"fly2", "duration":150},
-                {"img":"fly3", "duration":150}
+                {"img":"ufo1", "width":128, "height":96, "duration":150},
+                {"img":"ufo2", "width":128, "height":96, "duration":150},
+                {"img":"ufo3", "width":128, "height":96, "duration":150},
+                {"img":"ufo4", "width":128, "height":96, "duration":150},
+                {"img":"ufo5", "width":128, "height":96, "duration":150}
             ],
             "right": [
-                {"img":"fly1", "operators":["mirror"], "duration":150},
-                {"img":"fly2", "operators":["mirror"], "duration":150},
-                {"img":"fly3", "operators":["mirror"], "duration":150}
+                {"img":"ufo1", "operators":["mirror"], "width":128, "height":96, "duration":150},
+                {"img":"ufo2", "operators":["mirror"], "width":128, "height":96, "duration":150},
+                {"img":"ufo3", "operators":["mirror"], "width":128, "height":96, "duration":150},
+                {"img":"ufo4", "operators":["mirror"], "width":128, "height":96, "duration":150},
+                {"img":"ufo5", "operators":["mirror"], "width":128, "height":96, "duration":150}
             ],
             "deadLeft": [
-                {"img":"fly1", "operators":["flip"], "duration":150},
-                {"img":"fly2", "operators":["flip"], "duration":150},
-                {"img":"fly3", "operators":["flip"], "duration":150}
+                {"img":"ufo1", "operators":["flip"], "width":128, "height":96, "duration":150},
+                {"img":"ufo2", "operators":["flip"], "width":128, "height":96, "duration":150},
+                {"img":"ufo3", "operators":["flip"], "width":128, "height":96, "duration":150},
+                {"img":"ufo4", "operators":["flip"], "width":128, "height":96, "duration":150},
+                {"img":"ufo5", "operators":["flip"], "width":128, "height":96, "duration":150}
             ],
             "deadRight": [
-                {"img":"fly1", "operators":["mirror","flip"], "duration":150},
-                {"img":"fly2", "operators":["mirror","flip"], "duration":150},
-                {"img":"fly3", "operators":["mirror","flip"], "duration":150}
+                {"img":"ufo1", "operators":["mirror","flip"], "width":128, "height":96, "duration":150},
+                {"img":"ufo2", "operators":["mirror","flip"], "width":128, "height":96, "duration":150},
+                {"img":"ufo3", "operators":["mirror","flip"], "width":128, "height":96, "duration":150},
+                {"img":"ufo4", "operators":["mirror","flip"], "width":128, "height":96, "duration":150},
+                {"img":"ufo5", "operators":["mirror","flip"], "width":128, "height":96, "duration":150}
             ]
         },
         "powerup": {
@@ -93,37 +101,37 @@
         "heart": {
             "type": "Heart",
             "default": [
-                {"img":"heart1", "duration":150},
-                {"img":"heart2", "duration":150},
-                {"img":"heart3", "duration":150}
+                {"img":"portal1", "width":64, "height":64, "duration":150},
+                {"img":"portal2", "width":64, "height":64, "duration":150},
+                {"img":"portal3", "width":64, "height":64, "duration":150}
             ]
         },
         "grub": {
             "type": "Grub",
             "left": [
-                {"img":"grub1", "duration":150},
-                {"img":"grub2", "duration":150}
+                {"img":"creature1", "width":64, "height":48, "duration":150},
+                {"img":"creature2", "width":64, "height":48, "duration":150}
             ],
             "right": [
-                {"img":"grub1", "operators":["mirror"], "duration":150},
-                {"img":"grub2" , "operators":["mirror"], "duration":150}
+                {"img":"creature1", "operators":["mirror"], "width":64, "height":48, "duration":150},
+                {"img":"creature2", "operators":["mirror"], "width":64, "height":48, "duration":150}
             ],
             "deadLeft": [
-                {"img":"grub1", "operators":["flip"], "duration":150},
-                {"img":"grub2", "operators":["flip"], "duration":150}
+                {"img":"creature1", "operators":["flip"], "width":64, "height":48, "duration":150},
+                {"img":"creature2", "operators":["flip"], "width":64, "height":48, "duration":150}
             ],
             "deadRight": [
-                {"img":"grub1", "operators":["mirror","flip"], "duration":150},
-                {"img":"grub2" , "operators":["mirror","flip"], "duration":150}
+                {"img":"creature1", "operators":["mirror","flip"], "width":64, "height":48, "duration":150},
+                {"img":"creature2", "operators":["mirror","flip"], "width":64, "height":48, "duration":150}
             ]
         },
         "star": {
             "type": "Star",
             "default": [
-                {"img":"star1", "duration":150},
-                {"img":"star2", "duration":150},
-                {"img":"star3", "duration":150},
-                {"img":"star4", "duration":150}
+                {"img":"fuelcell1", "width":64, "height":64, "duration":150},
+                {"img":"fuelcell2", "width":64, "height":64, "duration":150},
+                {"img":"fuelcell3", "width":64, "height":64, "duration":150},
+                {"img":"fuelcell4", "width":64, "height":64, "duration":150}
             ]
         }
     },
