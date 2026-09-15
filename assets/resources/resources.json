@@ -101,9 +101,9 @@
         "heart": {
             "type": "Heart",
             "default": [
-                {"img":"heart1", "duration":150},
-                {"img":"heart2", "duration":150},
-                {"img":"heart3", "duration":150}
+                {"img":"portal1", "width":64, "height":64, "duration":150},
+                {"img":"portal2", "width":64, "height":64, "duration":150},
+                {"img":"portal3", "width":64, "height":64, "duration":150}
             ]
         },
         "grub": {
