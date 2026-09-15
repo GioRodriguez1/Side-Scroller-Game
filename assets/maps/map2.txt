@@ -9,14 +9,14 @@
 #   1       Bad Guy 1 (grub)
 #   2       Bad Guy 2 (fly)
 @parallax-layer bg2
-BF          o o o                o o o o o o o o o o o o o o o o o o o o o o o                EB
-AD         IIIIIII              IIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIIII               CA
-AD 0                    o o o                I                   EBBBBBBBBBBBBBF     o o o o  CA
-AD                     IIIIIII               I                   CAAAAAAAAAAAAAD    o o o o o CA
-AD                                           I             o o   CAAAAAAAAAAAAAHF    o o o o  CA
-AD                    2   !        2                      IIIII  CAAAAAAAAAAAAAAD   o o o o o CA
-AD                      IIIII                                    CAAAAAAAAAAAAAAHF   IIIIIII  CA
-AD         III                          1    1  1        2       CAAAAAAAAAAAAAAAD  o o o o o CA
-AD                            1      IIIIIIIIIIIII               CAAAAAAAAAAAAAAAHF  o o o o  CA
-AD      1       EBBBBBBBBBBBBBBBF     o o o o o o              * CAAAAAAAAAAAAAAAAD o o o o o CA
-AHBBBBBBBBBBBBBBGAAAAAAAAAAAAAAAHBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBGAAAAAAAAAAAAAAAAHBBBBBBBBBBBGA
+AD                                                                                            CA
+AD                                                                                            CA
+AD                                                                                            CA
+AD                                         o         o                                        CA
+AD                                  oooooo         oo2ooooo                                   CA
+AD                           ooo   IIIIIII  oo1oo IIIIIIIII oooo o o                          CA
+AD       o               oo   2!       oooo EBBBF        o  EBBBF o1oo  o           oo        CA
+AD    oo    o   o    o   1   EBBF     IIIIIICAAAD           CAAAD BBBB o2ooo    ooooo   o     CA
+AD   o  o  o1o o o  o   BBBB CAAD                                 AAAA IIIII o o BBBB  o1*oo  CA
+AD 0      BBBB     BBBB AAAA                                                 BB  AAAA  EBBBF  CA
+ABBBBBBBBBAAAABBGHBAAAABBBBBBBBBBBBBBBBBBBBBGHBBBBBBBBBBBBBBBBBBBBBBBBBBGHBBBAABBBBBBBBCAAADBBBA
