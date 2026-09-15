@@ -13,6 +13,7 @@
             "background": "assets/images/background.png",
             "bg1": "assets/images/background.png",
             "bg2": "assets/images/background2.png",
+            "bg3": "assets/images/background3.png",
             "powerup4": "assets/images/powerup4.png",
             "powerup2": "assets/images/powerup2.png",
             "powerup3": "assets/images/powerup3.png",
@@ -42,7 +43,8 @@
         },
         "text": {
             "map1": "assets/maps/map1.txt",
-            "map2": "assets/maps/map2.txt"
+            "map2": "assets/maps/map2.txt",
+            "map3": "assets/maps/map3.txt"
         },
         "sound": {
             "music": "assets/sounds/music.mp3",

@@ -92,10 +92,9 @@
         "powerup": {
             "type": "PowerUp",
             "default": [
-                {"img":"powerup1", "duration":150},
-                {"img":"powerup2", "duration":150},
-                {"img":"powerup3", "duration":150},
-                {"img":"powerup4", "duration":150}
+                {"img":"shield1", "width":64, "height":64, "duration":150},
+                {"img":"shield2", "width":64, "height":64, "duration":150},
+                {"img":"shield3", "width":64, "height":64, "duration":150}
             ]
         },
         "heart": {
@@ -139,6 +138,7 @@
         "background": "background",
         "bg1": "bg1",
         "bg2": "bg2",
+        "bg3": "bg3",
         "A": "tile_A",
         "B": "tile_B",
         "C": "tile_C",
@@ -166,7 +166,8 @@
         },
         "levels": [
             "map1",
-            "map2"
+            "map2",
+            "map3"
         ]
     }
 }
