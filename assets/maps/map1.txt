@@ -16,13 +16,13 @@
 #   2       Bad Guy 2 (fly)
 @parallax-layer bg1
 @music music
-                                                                
-                                                          o    o
-                                                     o     o    o
-                       o-o o        o o o       o     o      o   
-                      IIIIIII      IIIIIII       o     o         2 
-                                                  o        2      
-                                  2                2 EF           
-     0           EF                                 EGD           
-        EF  1  - CD       1           1            EGAD     *     
-BBBBBBBBGHBBBBBBBGHBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBGAAHBBBBBBBBBBBB
+
+                                                                                                                                     
+                                   2             2      o^  o                   o2        !                  2                 
+           2                    o !      2                1    - o      2            2       o    2   2              2
+                    o            1                                         o   EBF     o            o                     o  ^ o  o
+         o        1            EBBF    o         o      CAAAAAAAAAAD                         EBBF            o                1   -
+                  III       -                         III                   EBF         EBF           IIII   1    o         EBBBBBBBBBBF
+              II         EBBF          EBBBF                                                                III    -        CAAAAAAAAAAD
+  0   1  III  -                                 III                        1           -       1                 IIII                    *
+BBBBBBBBBBGHBBBBBBBBBBBBGHBBBBBBBBBBBBGAAHBBBBBBBBBBGHBBBBBBBBBBBBGHBBBBBBBBBBBBGAAHBBBBBBBBBBGHBBBBBBBBBBBBGHBBBBBBBBBBBBGAAHBBBBBBBBBBBBBB
