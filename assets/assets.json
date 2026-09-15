@@ -38,7 +38,7 @@
             "fuelcell4": "assets/images/fuelcell4.png"
         },
         "spritesheet": {
-            "caveman": "assets/images/spritesheet_caveman.png"
+            "aliens": "assets/images/spritesheet_aliens.png"
         },
         "text": {
             "map1": "assets/maps/map1.txt",
