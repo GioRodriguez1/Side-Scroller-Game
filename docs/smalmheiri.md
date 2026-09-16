@@ -1,4 +1,5 @@
 ## Repo and Codebase Organization
+
 The repo is seperated into multiple folders:
 
 -Source Code
@@ -20,3 +21,10 @@ I used GPT-5.6 Sol Image generator to create all the backgrounds. I asked it to 
 
 I also used GPT-5.6 Sol Image generator for drawing the sprite which is an astronaut version of bucky badger in order to fit the style of space.
 
+## Best Practices Learned
+
+This project made me understand how important version control when working with a team. I never understood why we create branches before this project, but now I do.
+
+I learned how important CI/CD and testing. I had to run tests before pushing my code in order to not break anything throughout our code.
+
+I definetly learned how to use AI effectively when software developing. Claude code helped me how each file works before editing it. Also Chatgpt helped to generate the images.
