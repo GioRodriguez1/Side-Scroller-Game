@@ -12,6 +12,10 @@ export function computeParallaxX(
     mapWidth: number,
     bgWidth: number
 ): number {
+    if (mapWidth === myW) {
+        return 0;
+    }
+
     return Math.trunc((offsetX * (myW - bgWidth)) / (myW - mapWidth));
 }
 
