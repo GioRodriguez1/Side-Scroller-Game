@@ -6,6 +6,11 @@
 Reach your partner directly by emailing the address above — it's their @wisc.edu NetID email.
 ---
 
+## Play Your Game
+
+Play the game live: https://side-scroller-grodriguez34-smalmheiri-8785b7.pages.doit.wisc.edu
+---
+
 # Typescript Game
 
 ## Setup
